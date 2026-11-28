@@ -1,0 +1,14 @@
+{
+  "rows": 369360,
+  "grid_cells": 810,
+  "dates": 456,
+  "missing_predictions": 0,
+  "negative_predictions": 0,
+  "population_fallback_cells": 93480,
+  "predictor_missing_values_before_imputation": 204120,
+  "prediction_min": 7.25300407409668,
+  "prediction_median": 20.050533294677734,
+  "prediction_mean": 21.5587158203125,
+  "prediction_max": 48.622406005859375,
+  "prediction_file": "C:\\Users\\USER\\OneDrive\\Desktop\\Nai_PM2.5_Study\\Reproducibility\\outputs\\grid_predictions_v3\\nairobi_daily_pm25_grid_predictions_v3.csv"
+}

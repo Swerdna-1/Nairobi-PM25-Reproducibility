@@ -1,0 +1,20 @@
+Nairobi PM2.5 Reproducibility Environment
+
+Core libraries
+
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+geopandas
+matplotlib
+
+Notebook environment
+
+jupyter
+ipykernel
+
+Status
+
+Dependency names recorded. Exact installed versions are not yet pinned or verified.
